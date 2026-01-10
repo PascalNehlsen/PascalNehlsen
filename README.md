@@ -74,13 +74,12 @@ I'm a **DevSecOps Engineer with Full-Stack expertise** who integrates security a
 
 ## Philosophy
 
-> [!TIP]
 > **"Code is like bridges, they connect people. Building secure, scalable bridges and empowering teams to create amazing things."**
 
 I believe in: <br>
 **Security by Design**: Not an afterthought, but the foundation <br>
 **Collaborative Engineering**: Knowledge transfer & mentoring are essential <br>
-**Continuous Improvement**: Learning, iterating, optimizing – always <br>
+**Continuous Improvement**: Learning, iterating, optimizing - always <br>
 **Innovation with Responsibility**: Cutting-edge technology with best practices
 
 ## Get in Touch
